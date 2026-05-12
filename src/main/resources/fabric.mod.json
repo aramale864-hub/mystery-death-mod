@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "mystery_death",
+  "version": "${version}",
+  "name": "Mystery Death",
+  "description": "Your world has a secret damage limit. Exceed it — and the world is deleted forever.",
+  "authors": ["You"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.mysterydeath.MysteryDeathMod"
+    ]
+  },
+  "mixins": [
+    "mysterydeath.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.22",
+    "fabric-api": "*",
+    "minecraft": "~1.20.1"
+  }
+}
